@@ -1,0 +1,17 @@
+# Architect: selected rows in the theme's signature color (Omarchy's default uses accent).
+[menu]
+# Cards, rows, and selected-row treatment. Alpha companions (where present)
+# go from 0 (invisible) to 1 (opaque). scrim is the full-screen dim layer
+# behind the card. Clipboard and emojis inherit these tokens.
+background                = "#0E0D0D"
+background-alpha          = 1.0
+text                      = "#EDE8E0"
+border                    = "hyprland.active-border-foreground"
+border-alpha              = 1.0
+scrim                     = "#0E0D0D"
+scrim-alpha               = 0.7
+selected-background       = "#C9A84C"
+selected-background-alpha = 0.08
+selected-text             = "#C9A84C"
+selected-border           = "#C9A84C"
+selected-border-alpha     = 0.25
