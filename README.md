@@ -30,6 +30,16 @@ geometric diamond corner accents, zero border-radius on most elements. Crisp sli
 omarchy theme install https://github.com/LiteraryUniverse/omarchy-architect-theme
 ```
 
+## Art Deco · Gilded Spire
+
+[![Gilded Spire wallpaper](backgrounds/01-gilded-spire.jpg)](backgrounds/intros/01-gilded-spire.mp4)
+
+A band of light climbs the stepped facade, catches the silver star and fans out over the skyline.
+[Watch the intro](backgrounds/intros/01-gilded-spire.mp4).
+
+This is the first wallpaper on a fresh install. If Omarchy remembers another
+background, press `SUPER+CTRL+SPACE` and choose `01-gilded-spire.jpg`.
+
 ## Meridian Library
 
 [![Meridian Library wallpaper](backgrounds/meridian-library.jpg)](backgrounds/intros/meridian-library.mp4)
@@ -37,7 +47,7 @@ omarchy theme install https://github.com/LiteraryUniverse/omarchy-architect-them
 The library lights up floor by floor, from the entrance to the spire. [Watch the intro](backgrounds/intros/meridian-library.mp4).
 
 With Architect active, press `SUPER+CTRL+SPACE` and choose `meridian-library.jpg`.
-Omarchy remembers the selection. The new scene and the LU designs (bg1, bg6, bg8)
+Omarchy remembers the selection. Both scenes and the LU designs (bg1, bg6, bg8)
 have silent 2.4-second intros that play once on desktop login and when switching
 to the wallpaper. Use `omarchy theme bg intro disable` to keep the stills or
 `omarchy theme bg intro enable` to restore motion.
