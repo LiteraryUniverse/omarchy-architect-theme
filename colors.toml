@@ -39,3 +39,6 @@ bright_magenta = "#FFB0E8"
 # Terminal text selection keeps the champagne gold identity
 selection_background = "#C9A84C"
 selection_foreground = "#0E0D0D"
+
+# Papercraft details in polished chrome against the gold faces.
+icon_mark = "#A8B8C8"

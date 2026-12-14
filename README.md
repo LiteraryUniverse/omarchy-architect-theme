@@ -30,6 +30,21 @@ geometric diamond corner accents, zero border-radius on most elements. Crisp sli
 omarchy theme install https://github.com/LiteraryUniverse/omarchy-architect-theme
 ```
 
+## Meridian Library
+
+[![Meridian Library wallpaper](backgrounds/meridian-library.jpg)](backgrounds/intros/meridian-library.mp4)
+
+The library lights up floor by floor, from the entrance to the spire. [Watch the intro](backgrounds/intros/meridian-library.mp4).
+
+With Architect active, press `SUPER+CTRL+SPACE` and choose `meridian-library.jpg`.
+Omarchy remembers the selection. The new scene and the LU designs (bg1, bg6, bg8)
+have silent 2.4-second intros that play once on desktop login and when switching
+to the wallpaper. Use `omarchy theme bg intro disable` to keep the stills or
+`omarchy theme bg intro enable` to restore motion.
+
+Papercraft icons use gold and chrome. The [LU setup](https://github.com/LiteraryUniverse/lu-omarchy)
+adds a matching quill and stars for the Literary Universe web app.
+
 ## Matching blog theme
 
 Your blog on [Literary Universe](https://www.literaryuniverse.com) can match this desktop:
