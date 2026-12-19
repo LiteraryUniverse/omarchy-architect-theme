@@ -47,6 +47,13 @@ background, press `SUPER+CTRL+SPACE` and choose `00-lucas-blueprint.jpg`.
 A band of light climbs the stepped facade, catches the silver star and fans out over the skyline.
 [Watch the intro](backgrounds/intros/01-gilded-spire.mp4).
 
+## Valley at Night
+
+[![Valley at Night wallpaper](backgrounds/valley-at-night.jpg)](backgrounds/intros/valley-at-night.mp4)
+
+A ribbon of light winds through the valley as the stars above the book towers brighten.
+[Watch the intro](backgrounds/intros/valley-at-night.mp4).
+
 ## Meridian Library
 
 [![Meridian Library wallpaper](backgrounds/meridian-library.jpg)](backgrounds/intros/meridian-library.mp4)
@@ -54,7 +61,7 @@ A band of light climbs the stepped facade, catches the silver star and fans out 
 The library lights up floor by floor, from the entrance to the spire. [Watch the intro](backgrounds/intros/meridian-library.mp4).
 
 With Architect active, press `SUPER+CTRL+SPACE` and choose `meridian-library.jpg`.
-Omarchy remembers the selection. All three scenes and the LU designs (bg1, bg6, bg8)
+Omarchy remembers the selection. All four scenes and the LU designs (bg1, bg6, bg8)
 have silent 2.4-second intros that play once on desktop login and when switching
 to the wallpaper. Use `omarchy theme bg intro disable` to keep the stills or
 `omarchy theme bg intro enable` to restore motion.
