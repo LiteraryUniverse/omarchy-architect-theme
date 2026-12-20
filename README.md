@@ -30,6 +30,15 @@ geometric diamond corner accents, zero border-radius on most elements. Crisp sli
 omarchy theme install https://github.com/LiteraryUniverse/omarchy-architect-theme
 ```
 
+## Matching cursors
+
+This theme includes [static](cursors/LU-Architect-static.tar.gz) and
+[animated](cursors/LU-Architect-animated.tar.gz) Hyprcursor and Xcursor packs.
+For automatic switching with the active Omarchy theme, use the
+[LU cursor installer](https://github.com/LiteraryUniverse/lu-omarchy#optional-cursors).
+For manual installation, extract one pack into `~/.local/share/icons`
+and select `LU-Architect` in your cursor settings.
+
 ## Luca’s Blueprint
 
 [![Luca’s Blueprint wallpaper](backgrounds/00-lucas-blueprint.jpg)](backgrounds/intros/00-lucas-blueprint.mp4)
